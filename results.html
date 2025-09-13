@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoteX - Results</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 40px 10px;
+    }
+
+    .results-card {
+      width: 100%;
+      max-width: 1000px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(8px);
+      padding: 28px;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+      animation: fadeIn 0.6s ease;
+    }
+
+    .results-card h2 {
+      margin-bottom: 20px;
+      font-size: 24px;
+      color: #0ea5a0;
+      text-align: center;
+    }
+
+    .results-card h3 {
+      margin-top: 30px;
+      font-size: 18px;
+      color: #38bdf8;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+    }
+
+    th, td {
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 10px;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    th {
+      background: rgba(14, 165, 160, 0.2);
+      color: #0ea5a0;
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background: #0ea5a0;
+      color: white;
+      font-size: 15px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #0d9488;
+    }
+
+    #partyResults ul {
+      margin: 12px 0;
+      padding-left: 20px;
+    }
+
+    #partyResults li {
+      margin: 6px 0;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="results-card">
+    <h2>Total Votes Recorded: <span id="voteCount">0</span></h2>
+
+    <h3>Registered Voters</h3>
+    <table id="resultsTable">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>Phone</th>
+          <th>Voter ID</th>
+          <th>Aadhaar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Data inserted by JS -->
+      </tbody>
+    </table>
+
+    <h3>Party Results</h3>
+    <div id="partyResults">
+      <!-- Party data inserted by JS -->
+    </div>
+
+    <a href="index.html" class="btn">Back to Home</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

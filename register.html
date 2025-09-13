@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoteX - Registration</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .register-card {
+      width: 100%;
+      max-width: 450px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(8px);
+      padding: 28px;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+      animation: fadeIn 0.6s ease;
+    }
+
+    .register-card h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 24px;
+      color: #0ea5a0;
+    }
+
+    .register-card label {
+      display: block;
+      margin-top: 14px;
+      font-weight: 500;
+      font-size: 14px;
+    }
+
+    .register-card input {
+      width: 100%;
+      padding: 12px;
+      margin-top: 6px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      font-size: 14px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #f8fafc;
+      transition: background 0.2s;
+    }
+
+    .register-card input:focus {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid #0ea5a0;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      margin-top: 22px;
+      padding: 12px;
+      background: #0ea5a0;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #0d9488;
+    }
+
+    .note {
+      margin-top: 14px;
+      text-align: center;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="register-card">
+    <h2>Voter Registration</h2>
+   <form id="registrationForm">
+     <label for="name">Full Name</label>
+     <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+     <label for="phone">Phone Number</label>
+     <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+     <label for="voterid">Voter ID</label>
+     <input type="text" id="voterid" name="voterid" placeholder="Enter your Voter ID" required>
+
+     <label for="aadhaar">Aadhaar Number</label>
+     <input type="text" id="aadhaar" name="aadhaar" placeholder="Enter your Aadhaar number" required>
+
+     <button type="submit" class="btn">Submit Registration</button>
+   </form>
+    <p class="note">Your details are securely stored for voting purposes only.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
